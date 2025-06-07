@@ -1,0 +1,38 @@
+{
+  "name": "gen-transcription",
+  "version": "1.0.0",
+  "main": "src/index.ts",
+  "scripts": {
+    "lint": "scripty",
+    "run": "scripty",
+    "watch:run": "scripty",
+    "watch": "scripty"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "type": "module",
+  "config": {
+    "scripty": {
+      "parallel": true,
+      "path": "script"
+    }
+  },
+  "dependencies": {
+    "openai": "^5.0.1",
+    "scripty": "^3.0.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.27.0",
+    "@types/node": "^22.15.27",
+    "eslint": "^9.27.0",
+    "eslint-config-prettier": "^10.1.5",
+    "eslint-plugin-simple-import-sort": "^12.1.1",
+    "globals": "^16.2.0",
+    "nodemon": "^3.1.10",
+    "prettier": "^3.5.3",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.33.0"
+  }
+}
